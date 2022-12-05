@@ -1,4 +1,4 @@
-## Guppe Groups FAQ
+## Guppe Groups Frequently Asked Questions
 
 <dl>
   <dt><h3>How can I support Guppe?</h3></dt>
